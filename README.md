@@ -1,8 +1,10 @@
 # PC na Mão: programa do computador
 
-O app **PC na Mão** transforma o celular Android em mouse e teclado do computador. Este é o programa que o Windows e o Mac precisam para receber os comandos pelo Wi-Fi. Ele é gratuito e feito pela [Agência Colors](https://agenciacolors.digital/).
+O app **PC na Mão** transforma o celular Android em mouse e teclado do computador. Este é o arquivo que o Windows e o Mac abrem para receber os comandos pelo Wi-Fi. Ele é gratuito e feito pela [Agência Colors](https://agenciacolors.digital/).
 
-**Página do app, com o passo a passo:** https://agenciacolors.digital/pc-na-mao/
+**O jeito mais fácil:** abra https://agenciacolors.digital/pc no computador. O arquivo certo baixa sozinho e a página mostra o que clicar.
+
+**Página do app:** https://agenciacolors.digital/pc-na-mao/
 
 ## Baixar
 
@@ -11,11 +13,13 @@ O app **PC na Mão** transforma o celular Android em mouse e teclado do computad
 | Windows 10 e 11 | [PC-na-Mao-Windows.exe](https://github.com/Condutrix/pc-na-mao-programas/raw/main/PC-na-Mao-Windows.exe) |
 | Mac, com macOS 11 ou mais novo (Apple e Intel) | [PC-na-Mao-Mac.dmg](https://github.com/Condutrix/pc-na-mao-programas/raw/main/PC-na-Mao-Mac.dmg) |
 
-Versão 1.0.0. Soma SHA-256 de cada arquivo:
+No Windows é um arquivo só: não instala nada, não pede senha de administrador e não mexe no firewall. Abriu, funciona. Para tirar, é só fechar e apagar o arquivo (se você ligou "Abrir junto com o Windows", desligue antes).
+
+Versão 1.2.0. Soma SHA-256 de cada arquivo:
 
 ```
-d6040c234542ce2e367002048d0957d7ccaa1494495124245b8bed6908ad0c6d  PC-na-Mao-Windows.exe
-c8768a63290e669860a69ceb6dbe45857dda9bc9f5a74565d77e3e7f336a425b  PC-na-Mao-Mac.dmg
+ac9a418e64b0048fa6e676ffdfce618e93df6ad96980a63361381c2e35ea5ef8  PC-na-Mao-Windows.exe
+5db6c081d0a08d62b5a5e645a753f755099ab0cc943b3aaafa40708978044eae  PC-na-Mao-Mac.dmg
 ```
 
 ## Na primeira vez
@@ -28,6 +32,7 @@ O programa ainda não tem a assinatura paga da Microsoft nem a da Apple, então 
 ## Segurança
 
 - Só aceita conexões da rede local.
+- No Windows, é o programa que chama o celular na rede local. Ele não abre nenhuma porta no computador.
 - O celular só conecta depois de digitar o código de 6 números, ou ler o QR code, que aparece na janela do programa.
 - Toda a conversa é cifrada (TLS) e o celular guarda a identidade do computador para não aceitar outro no lugar.
 - Cinco códigos errados bloqueiam novos pedidos por um tempo.
@@ -37,4 +42,4 @@ Achou um problema? Escreva para contato@agenciacolors.digital.
 
 ---
 
-**English:** PC na Mão turns an Android phone into the mouse and keyboard of your computer. This is the free companion program for Windows and Mac. Get started at https://agenciacolors.digital/pc-na-mao/en/
+**English:** PC na Mão turns an Android phone into the mouse and keyboard of your computer. This is the free companion file for Windows and Mac. On Windows it is a single file: nothing to install, no administrator password, no firewall changes. Easiest way: open https://agenciacolors.digital/pc on the computer.

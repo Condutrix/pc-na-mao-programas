@@ -8,10 +8,15 @@ O app **PC na Mão** transforma o celular Android em mouse e teclado do computad
 
 | Sistema | Arquivo |
 |---|---|
-| Windows 10 e 11 | [PC-na-Mao-Windows.exe](https://github.com/Condutrix/pc-na-mao-programas/releases/latest/download/PC-na-Mao-Windows.exe) |
-| Mac, com macOS 11 ou mais novo (Apple e Intel) | [PC-na-Mao-Mac.dmg](https://github.com/Condutrix/pc-na-mao-programas/releases/latest/download/PC-na-Mao-Mac.dmg) |
+| Windows 10 e 11 | [PC-na-Mao-Windows.exe](https://github.com/Condutrix/pc-na-mao-programas/raw/main/PC-na-Mao-Windows.exe) |
+| Mac, com macOS 11 ou mais novo (Apple e Intel) | [PC-na-Mao-Mac.dmg](https://github.com/Condutrix/pc-na-mao-programas/raw/main/PC-na-Mao-Mac.dmg) |
 
-A soma SHA-256 de cada arquivo fica na página da versão.
+Versão 1.0.0. Soma SHA-256 de cada arquivo:
+
+```
+d6040c234542ce2e367002048d0957d7ccaa1494495124245b8bed6908ad0c6d  PC-na-Mao-Windows.exe
+c8768a63290e669860a69ceb6dbe45857dda9bc9f5a74565d77e3e7f336a425b  PC-na-Mao-Mac.dmg
+```
 
 ## Na primeira vez
 
